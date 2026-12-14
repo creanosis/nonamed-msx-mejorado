@@ -2,7 +2,7 @@
 
 Versión mejorada no oficial del juego Nonamed, de Dinamic (1986).
 
-Este repositorio **no incluye el juego**, solo un parche que se aplica sobre tu propia copia en formato TSX.
+En la versión 1.1 está el juego con el parche ya incluido, se ha quitado el extra de al terminar el juego, el mensaje final va acompañado de una frase nueva elegida al azar.
 
 ## CÓMO APLICAR EL PARCHE
 
@@ -57,7 +57,7 @@ Cuando el personaje está cerca del borde de la pantalla, al final de un scroll,
 ### Extras
 
 - Al conseguir la llave aparece un mensaje con una pista sutil sobre lo que debes hacer, y una pista visual ayuda a identificar el paso final.
-- Al terminar el juego, el mensaje final va acompañado de una frase nueva elegida al azar.
+- Al terminar el juego, el mensaje final va acompañado de una frase nueva elegida al azar. (ELIMINADO EN LA VERSIÓN 1.1. daba errores en las vidas)
 
 ## DETALLES TÉCNICOS
 
