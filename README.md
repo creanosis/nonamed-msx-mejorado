@@ -6,7 +6,7 @@ En la versión 1.2 está el juego con el parche ya incluido, se han quitado los 
 
 En la versión 1.1 está el juego con el parche ya incluido, se ha quitado el extra de al terminar el juego, el mensaje final va acompañado de una frase nueva elegida al azar.
 
-## CÓMO APLICAR EL PARCHE
+## CÓMO APLICAR EL PARCHE  (YA NO ES NECESARIO, EL PARCHE YA ESTÁ INCLUIDO EN EL TSX)
 
 1. Necesitas el TSX original. El nombre del fichero da igual, pero el contenido tiene que ser exactamente este volcado (el usado para el parche se llama así):
 
