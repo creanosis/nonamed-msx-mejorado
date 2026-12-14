@@ -2,6 +2,8 @@
 
 Versión mejorada no oficial del juego Nonamed, de Dinamic (1986).
 
+En la versión 1.2 está el juego con el parche ya incluido, se han quitado los dos EXTRAS, dado que provocaba fallos en el marcador de vidas. Intentaré solucionarlo en una versión futura. Gracias por la comprensión.
+
 En la versión 1.1 está el juego con el parche ya incluido, se ha quitado el extra de al terminar el juego, el mensaje final va acompañado de una frase nueva elegida al azar.
 
 ## CÓMO APLICAR EL PARCHE
@@ -54,7 +56,7 @@ Cuando el personaje está cerca del borde de la pantalla, al final de un scroll,
 - Eliminado el chasquido de las teclas.
 - La música del menú pasa de volumen 6 a 12, sobre un máximo de 15. Los efectos de la partida suenan a 15.
 
-### Extras
+### Extras (ELIMINADOS LOS EXTRAS EN LA VERSIÓN 1.2)
 
 - Al conseguir la llave aparece un mensaje con una pista sutil sobre lo que debes hacer, y una pista visual ayuda a identificar el paso final.
 - Al terminar el juego, el mensaje final va acompañado de una frase nueva elegida al azar. (ELIMINADO EN LA VERSIÓN 1.1. daba errores en las vidas)
